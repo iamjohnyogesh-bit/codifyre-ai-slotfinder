@@ -1,0 +1,15 @@
+# slotfinder has no third-party dependencies.
+#
+# It runs on the Python 3.9+ standard library alone, including zoneinfo.
+# On Windows the timezone database may need the small `tzdata` package from
+# PyPI, which is the one optional install this project ever asks for:
+#
+#     pip install tzdata
+#
+# Otherwise install nothing:
+#
+#     python -m slotfinder --zones "Asia/Kolkata,Europe/London" --duration 45
+#
+# If you prefer a console script, install the project itself:
+#
+#     pip install -e .
